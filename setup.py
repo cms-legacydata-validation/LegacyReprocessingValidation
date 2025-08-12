@@ -13,7 +13,7 @@ import re
 from setuptools import setup
 
 readme = open("README.md").read()
-history = open("CHANGELOG.md").read()
+# history = open("CHANGELOG.md").read()
 
 tests_require = [
     "pytest-reana>=0.9.1,<0.10.0",
@@ -45,7 +45,7 @@ setup(
     name="reana-demo-cms-reco",
     version=version,
     description=__doc__,
-    long_description=readme + "\n\n" + history,
+    long_description=readme,
     long_description_content_type="text/markdown",
     author="REANA",
     author_email="info@reana.io",
